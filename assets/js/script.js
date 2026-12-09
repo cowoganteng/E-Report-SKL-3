@@ -405,6 +405,32 @@ function renderTabelStatistik() {
     elGreetingTitle.textContent = "Selamat Datang di " + namaDesa;
   }
 
+
+  const slides = document.querySelectorAll(".slide");
+
+let index = 0;
+
+function showSlide() {
+
+    slides.forEach(slide=>{
+        slide.classList.remove("active");
+    });
+
+    index++;
+
+    if(index >= slides.length){
+        index = 0;
+    }
+
+    slides[index].classList.add("active");
+}
+
+// Slide pertama
+slides[0].classList.add("active");
+
+// Ganti slide setiap 4 detik
+setInterval(showSlide,4000);
+
   // Insialisasi Aplikasi: Memuat data, mencatat sesi kunjungan, mengisi pilihan kategori, 
   // dan menampilkan tabel statistik
   muatDataDariStorage();

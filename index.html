@@ -9,20 +9,15 @@
 <body>
 
   
- 📢 E-REPORT PENGADUAN WARGA                              
- Laporkan kerusakan fasilitas dengan mudah                
-                                                          
-🟢 Status : Aktif 24 Jam                                 
-👥 Total Pengguna : 254                                 
-📅 Hari ini : 18 November 2026      
-                    
+ 
+
 
       <!-- NAVBAR ATAS -->
   <header class="navbar">
     <div class="navbar-brand">
       <div class="logo-box">ER</div>
       <div>
-        <h1>E-Report Warga &amp; Sarpras</h1>
+        <h1> 📢 E-Report Warga &amp; Sarpras</h1>
         <p>Sistem Layanan Pengaduan Kerusakan &amp; Keluhan</p>
       </div>
     </div>
@@ -45,7 +40,9 @@
         </div>
         <div style="text-align: right;">
           <div style="font-size: 12px; color: var(--primary); font-weight: bold;" id="statusLayananText">
-            Status Layanan: Aktif 24 Jam
+            Status Layanan: Aktif 24 Jam!
+            <div style="font-size: 10px; color: var(--text-gray); font-weight: normal;">(Data tersimpan di browser, tidak hilang saat refresh)</div>
+            
           </div>
           <div style="font-size: 11px; color: var(--text-gray);" id="sessionVisitText">
             Sesi Kunjungan: 1x
@@ -56,20 +53,21 @@
       <!-- Kartu Statistik (Termasuk Persentase Penyelesaian dari Operator Aritmatika) -->
       <div class="stats-row">
         <div class="stat-card">
-          <div class="label">Total Laporan Masuk</div>
-          <div class="number" id="totalCount">4</div>
+          <div class="label">Menunggu</div>
+          <div class="number" id="totalCount"> ███░░░░░░░░ 25%</div>
         </div>
         <div class="stat-card wait">
           <div class="label">Menunggu Tindakan</div>
-          <div class="number" id="waitCount">1</div>
+          <div class="number" id="waitCount">░░░░░░░░░░ 0%</div>
         </div>
         <div class="stat-card proc">
           <div class="label">Sedang Diproses</div>
-          <div class="number" id="procCount">2</div>
+          <div class="number" id="procCount">██████░░░░░ 60%</div>
         </div>
         <div class="stat-card done">
-          <div class="label">Selesai (<span id="percentDone">25%</span>)</div>
-          <div class="number" id="doneCount">1</div>
+          <div class="label">Selesai </div>
+          <div class="number" id="doneCount">██████████ 100%</div>
+
         </div>
       </div>
 
@@ -89,6 +87,12 @@
               <label for="pelapor">Nama Pelapor</label>
               <input type="text" id="pelapor" placeholder="Contoh: Dimas Prakoso (X TKJ 1)">
             </div>
+
+            
+            <div class="form-group">
+              <label for="tanggal">Tanggal Laporan</label>
+              <input type="date" id="tanggal" placeholder="Pilih tanggal laporan...">
+             
 
             <div class="form-group">
               <label for="kategori">Kategori Laporan</label>
@@ -169,35 +173,26 @@
     </section>
 
     <!-- HALAMAN 2: ALUR PENGADUAN & PENERAPAN 15 MATERI JAVASCRIPT KELAS 10 SMK -->
-    <section class="section-page" id="pageGuide">
-      <div class="card">
-        <div class="card-title">Alur Kerja Sistem E-Report &amp; Dokumentasi Materi JavaScript</div>
-        <p class="card-subtitle">Seluruh 15 materi JavaScript Kelas 10 SMK telah diterapkan langsung di dalam kode program website ini:</p>
+    <section class="hero">
+    <div class="slider">
+        <div class="slides">
+            <div class="slide active">
+                <h1>E-Report Pengaduan</h1>
+                <p>Laporkan keluhan dengan cepat dan mudah.</p>
+            </div>
 
-        <div class="guide-grid">
-          <div class="step-box">
-            <span class="step-num">1</span>
-            <h4>Tulis &amp; Validasi Form</h4>
-            <p>Siswa mengisi form. JS mengecek input dengan <strong>Operator Logika &amp; Percabangan If-Else</strong> sebelum dimasukkan ke Array dengan <code>.push()</code>.</p>
-          </div>
-          <div class="step-box">
-            <span class="step-num">2</span>
-            <h4>Simpan ke Web Storage</h4>
-            <p>Data Array of Objects diubah menjadi teks JSON dengan <code>JSON.stringify()</code> lalu disimpan ke <code>localStorage</code> agar tidak hilang saat di-refresh.</p>
-          </div>
-          <div class="step-box">
-            <span class="step-num">3</span>
-            <h4>Manipulasi DOM &amp; Tabel</h4>
-            <p>Data disaring dengan <code>.filter()</code> dan diubah menjadi baris HTML tabel menggunakan <code>.map()</code> serta ditampilkan via <code>innerHTML</code>.</p>
-          </div>
-        </div>
+            <div class="slide">
+                <h1>Mudah Digunakan</h1>
+                <p>Isi formulir, kirim, dan pantau status laporan.</p>
+            </div>
 
-        <h3 style="font-size: 15px; margin-top: 24px; color: var(--text-dark);">Daftar 15 Materi JavaScript yang Diterapkan di Kode:</h3>
-        <div class="materi-grid" id="listMateriContainer">
-          <!-- Diisi menggunakan Perulangan FOR di JavaScript -->
+            <div class="slide">
+                <h1>Pelayanan Cepat</h1>
+                <p>Kami siap menindaklanjuti setiap pengaduan.</p>
+            </div>
         </div>
-      </div>
-    </section>
+    </div>
+</section>
 
     <script src="assets/js/script.js"></script>
 </body>
